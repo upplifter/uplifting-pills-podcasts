@@ -1,18 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
-	xmlns:content="http://purl.org/rss/1.0/modules/content/"
-	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
-	xmlns:dc="http://purl.org/dc/elements/1.1/"
-	xmlns:atom="http://www.w3.org/2005/Atom"
-	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
-	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
-	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-xmlns:podcast="https://podcastindex.org/namespace/1.0"
-xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
->
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/" version="2.0">
 
 <channel>
 	<title>Chill Pills - Uplifting Chillout Music with downtempo, vocal and instrumental chill out, lofi chillhop, lounge and ambient</title>
-	<atom:link href="https://www.uppmixes.com/albums/chill-pills/feed/" rel="self" type="application/rss+xml" />
+	<atom:link href="https://www.uppmixes.com/albums/chill-pills/feed/" rel="self" type="application/rss+xml"/>
 	<link>https://archive.org/details/ChillPills</link>
 	<description>Chill Pills are ad-free, multi-artist chillout albums, seamlessly mixed to deliver a dose of happiness with every listen. Curated from wide variety of downtempo, vocal and instrumental chill out, lofi chillhop, lounge, modern classical and ambient sounds.</description>
 	<lastBuildDate>Thu, 30 Jan 2025 03:05:00 +0000</lastBuildDate>
@@ -22,11 +13,11 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
 	
-	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 	<itunes:summary>Chill Pills are ad-free, multi-artist chillout albums, seamlessly mixed to deliver a dose of happiness with every listen. Curated from wide variety of downtempo, vocal and instrumental chill out, lofi chillhop, lounge, modern classical and ambient sounds.</itunes:summary>
 	<itunes:author>Uplifting Pills</itunes:author>
 	<itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />	<itunes:owner>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>	<itunes:owner>
 		<itunes:name>Uplifting Pills</itunes:name>
 		<itunes:email>upliftingpills@icloud.com</itunes:email>
 	</itunes:owner>
@@ -38,18 +29,18 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<url>https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg</url>
 		<link>https://archive.org/details/ChillPills</link>
 	</image>
-	<itunes:category text="Music" />
+	<itunes:category text="Music"/>
 	<itunes:category text="Health &amp; Fitness">
-		<itunes:category text="Mental Health" />
+		<itunes:category text="Mental Health"/>
 	</itunes:category>
 	<itunes:category text="Health &amp; Fitness">
-		<itunes:category text="Alternative Health" />
+		<itunes:category text="Alternative Health"/>
 	</itunes:category>
 	<rawvoice:rating>TV-G</rawvoice:rating>
 	<rawvoice:location>Canada</rawvoice:location>
 	<podcast:location>Canada</podcast:location>
 	<rawvoice:frequency>Monthly</rawvoice:frequency>
-	<podcast:podping usesPodping="true" />
+	<podcast:podping usesPodping="true"/>
 	<podcast:guid>14e1d4fd-17c5-50db-b2aa-644fef1310ff</podcast:guid>
 	<item>
 		<title>Light Upon Light</title>
@@ -58,7 +49,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 29 Jan 2025 05:00:42 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_82_-_Light_Upon_Light_%28Islamic_Nasheed_Mix%29.mp3</guid>
 					<description><![CDATA[
 
 <p><em>A bit of departure from mixes you hear on Chill Pills podcast: this is an Islamic songs (nasheed) mix infused with some lo-fi and ambient. The mix is a personal reflection of a defining journey I’ve been on for the past 4 years and going strong.</em></p>
@@ -194,7 +185,7 @@ vesky, Nadav Cohen ― Endless Love</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_82_-_Light_Upon_Light_%28Islamic_Nasheed_Mix%29.mp3" length="130195670" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_82_-_Light_Upon_Light_%28Islamic_Nasheed_Mix%29.mp3" length="130195670" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -221,7 +212,7 @@ All this to say, dear listeners: my heart has been filled with light upon light,
 <br /><br />Hope you enjoy this episode. Lyrics to all songs you hear are available here: <a href="http://simp.ly/p/LD4h11">http://simp.ly/p/LD4h11</a>. Please lookup and support the amazing artists featured in this mix.<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -231,7 +222,7 @@ All this to say, dear listeners: my heart has been filled with light upon light,
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 06 Jan 2025 18:46:56 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_81_-_Light_In_the_Darkness.mp3</guid>
 					<description><![CDATA[
 
 <p>This passage from one of my favorite books, <em><a href="https://heyitsbookishme.wordpress.com/2017/09/10/review-love-happiness-yasmin-mogahed/">Love &#38; Happiness</a> by Yasmin Mogahed, </em> speaks true to my spiritual transformation over the last 5 years or so, and is the inspiration for this mix.</p>
@@ -365,7 +356,7 @@ The Daydream Club ― Mightier</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_81_-_Light_In_the_Darkness.mp3" length="124584214" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_81_-_Light_In_the_Darkness.mp3" length="124584214" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -414,7 +405,7 @@ Kollen ― Stellar<br />
 15:52<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -424,7 +415,7 @@ Kollen ― Stellar<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 12 Aug 2024 23:48:24 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_80_-_Seconds_to_Infinity.mp3</guid>
 					<description><![CDATA[
 
 <p>"Every moment is its own universe. Each moment brings with it a new birth, a new opportunity to live, to turn back, to renew. Each moment is a new chance to get it right.</p>
@@ -512,7 +503,7 @@ Honeyroot ― Freeway</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_80_-_Seconds_to_Infinity.mp3" length="127246607" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_80_-_Seconds_to_Infinity.mp3" length="127246607" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -567,7 +558,7 @@ Mark Knopfler ― Going Home<br />
 Honeyroot ― Freeway<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -577,7 +568,7 @@ Honeyroot ― Freeway<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 17 May 2024 00:41:19 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_79_-_Gold_In_Them_Hills.mp3</guid>
 					<description><![CDATA[
 
 <p>"Every now and then life says<br />
@@ -695,7 +686,7 @@ Coldplay ― Up With The Birds</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_79_-_Gold_In_Them_Hills.mp3" length="142907696" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_79_-_Gold_In_Them_Hills.mp3" length="142907696" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -769,7 +760,7 @@ Blank &amp; Jones ― Summergroove<br />
 Coldplay ― Up With The Birds<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -779,7 +770,7 @@ Coldplay ― Up With The Birds<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 01 Mar 2024 05:00:34 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_78_-_Bluebird_of_Happiness.mp3</guid>
 					<description><![CDATA[
 
 <p>Let your spirit soar on the wings of "bluebird of happiness." Featuring my all-time favorite chillout song: Ulrich Schnauss's remix of Mojave 3's 2003 masterpiece of the same name, this mix is the sonic embodiment of that mythic bird, whispering secrets of joy. No feathers required – just hit play. &#x1f3b6;&#x2728;</p>
@@ -863,7 +854,7 @@ Koop feat. Yukimi Nagano ― Come To Me</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_78_-_Bluebird_of_Happiness.mp3" length="163233471" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_78_-_Bluebird_of_Happiness.mp3" length="163233471" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -914,7 +905,7 @@ Citrus Jam ― Nice Holiday<br />
 Koop feat. Yukimi Nagano ― Come To Me<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -924,7 +915,7 @@ Koop feat. Yukimi Nagano ― Come To Me<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 04 Feb 2024 05:00:45 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_77_-_Entwinement.mp3</guid>
 					<description><![CDATA[
 
 <p>Allow me to take you on a journey with the upbeat symphony of Entwinement: a meticulously crafted 30-track chillout mix that explores the theme of shared destiny and how intricately entwined we are on this planet. As the music unfolds, contemplate the beauty of our collective journey, and the importance of embracing our similarities while celebrating our unique paths. Let's open our hearts, connect with one another, and build more bridges towards love and understanding.</p>
@@ -1072,7 +1063,7 @@ Steven Gutheinz ― Connectivity</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_77_-_Entwinement.mp3" length="123399932" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_77_-_Entwinement.mp3" length="123399932" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -1171,7 +1162,7 @@ Brian Eno, Icebreaker ― An Ending Ascent, Pt. 1<br />
 Steven Gutheinz ― Connectivity<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -1181,7 +1172,7 @@ Steven Gutheinz ― Connectivity<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Tue, 28 Nov 2023 01:56:34 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_76_-_Dunia.mp3</guid>
 					<description><![CDATA[
 
 <p>"In the mindset of a traveler, there is a natural detachment that comes with the realization that something is only temporary. This worldly life, the dunia, is just like the ocean. And our hearts are the ships. We can use the ocean for our needs and as a means to get to our final destination.</p>
@@ -1275,7 +1266,7 @@ Andre Rieu ― Romance For Clara</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_76_-_Dunia.mp3" length="128664182" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_76_-_Dunia.mp3" length="128664182" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -1335,7 +1326,7 @@ Stephane De Lucia ― Trippin'<br />
 Andre Rieu ― Romance For Clara<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -1345,7 +1336,7 @@ Andre Rieu ― Romance For Clara<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 04 Nov 2023 20:58:26 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_75_-_Young_Collective.mp3</guid>
 					<description><![CDATA[
 
 <p><a href="https://soundbetter.com/profiles/27132-zane-callister">Zane Callister</a>, the man behind <em>Young Collective</em> moniker, is an artist whose music resonates with me. After featuring him in several mixes, I decided to do him justice by dedicating an entire mix to the gift he brings to this world.</p>
@@ -1457,7 +1448,7 @@ The Hope Arsenal ― Sierra Sky</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_75_-_Young_Collective.mp3" length="137208820" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_75_-_Young_Collective.mp3" length="137208820" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -1515,7 +1506,7 @@ Sonmi451 ― Grossglockner (Excerpt)<br />
 36:55<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -1525,7 +1516,7 @@ Sonmi451 ― Grossglockner (Excerpt)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 02 Oct 2023 23:58:44 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_74_-_Leap_of_Faith.mp3</guid>
 					<description><![CDATA[
 
 <p>I recently re-watched the record-setting supersonic, freefall jump that Felix Baumgartner <a href="https://www.youtube.com/watch?v=Hz2F_S3Tl0Y">performed</a> in October of 2012 from 39 km high up in space. The words he uttered before taking the leap of faith resonated with me:</p>
@@ -1611,7 +1602,7 @@ Lighthouse Family ― (I Wish I Knew How It Would Feel To Be) Free / One</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_74_-_Leap_of_Faith.mp3" length="128671784" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_74_-_Leap_of_Faith.mp3" length="128671784" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -1660,7 +1651,7 @@ Margot Reisinger ― Jupiter<br />
 Lighthouse Family ― (I Wish I Knew How It Would Feel To Be) Free / One<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -1670,7 +1661,7 @@ Lighthouse Family ― (I Wish I Knew How It Would Feel To Be) Free / One<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 11 Sep 2023 00:00:30 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_73_-_To_a_Better_Life.mp3</guid>
 					<description><![CDATA[
 
 <p>"There is a place nothing compares to but we only know<br />
@@ -1796,7 +1787,7 @@ DI3GO, qchill ― friday night</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_73_-_To_a_Better_Life.mp3" length="136484375" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_73_-_To_a_Better_Life.mp3" length="136484375" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -1876,7 +1867,7 @@ Luminous ― Set Me Free<br />
 DI3GO, qchill ― friday night<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -1886,7 +1877,7 @@ DI3GO, qchill ― friday night<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 21 Jul 2023 01:21:10 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_72_-_Fly_Me_to_the_Moon.mp3</guid>
 					<description><![CDATA[
 
 <p>"Fill my heart with song<br />
@@ -1986,7 +1977,7 @@ Riccardo Eberspacher feat. Odali ― Unforgettable</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_72_-_Fly_Me_to_the_Moon.mp3" length="141763044" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_72_-_Fly_Me_to_the_Moon.mp3" length="141763044" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -2047,7 +2038,7 @@ Pochill ― Stay<br />
 Riccardo Eberspacher feat. Odali ― Unforgettable<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -2057,7 +2048,7 @@ Riccardo Eberspacher feat. Odali ― Unforgettable<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 02 Jun 2023 23:37:33 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_71_-_Sunrays.mp3</guid>
 					<description><![CDATA[
 
 <p>"Upon the sea, while sunrays splay their gold,<br />
@@ -2177,7 +2168,7 @@ Bliss ― Kissing (Instrumental)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_71_-_Sunrays.mp3" length="136791793" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_71_-_Sunrays.mp3" length="136791793" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -2253,7 +2244,7 @@ Michael FK ― Dusk<br />
 Bliss ― Kissing (Instrumental)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -2263,7 +2254,7 @@ Bliss ― Kissing (Instrumental)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 19 May 2023 04:00:29 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_70_-_Dune_Riders.mp3</guid>
 					<description><![CDATA[
 
 <p>"Deep in the human unconscious is a pervasive need for a logical universe that makes sense. But the real universe is always one step beyond logic." ― Frank Herbert from Dune</p>
@@ -2347,7 +2338,7 @@ Cocogroove ― Puerto Azul (Blue Waves Mix)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_70_-_Dune_Riders.mp3" length="147280727" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_70_-_Dune_Riders.mp3" length="147280727" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -2398,7 +2389,7 @@ Michael E ― Ofelia's World<br />
 Cocogroove ― Puerto Azul (Blue Waves Mix)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -2408,7 +2399,7 @@ Cocogroove ― Puerto Azul (Blue Waves Mix)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Tue, 07 Mar 2023 00:47:36 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_69_-_Chasing_the_Seasons.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">Like a sparrow on a wire<br />
@@ -2520,7 +2511,7 @@ Craig Armstrong ― Hymn</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_69_-_Chasing_the_Seasons.mp3" length="142478783" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_69_-_Chasing_the_Seasons.mp3" length="142478783" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -2586,7 +2577,7 @@ Snow Patrol ― The Finish Line<br />
 Craig Armstrong ― Hymn<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -2596,7 +2587,7 @@ Craig Armstrong ― Hymn<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 11 Feb 2023 05:00:29 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_68_-_Everglow.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">"Oh, they say people come<br />
@@ -2750,7 +2741,7 @@ Big Thief ― Change (Edit)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_68_-_Everglow.mp3" length="128827078" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_68_-_Everglow.mp3" length="128827078" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -2844,7 +2835,7 @@ Lorenzo Lugari ― Lunar Tides<br />
 Big Thief ― Change (Edit)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -2854,7 +2845,7 @@ Big Thief ― Change (Edit)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 14 Jan 2023 05:00:52 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_67_-_Superhuman.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p class="single-quote">First mix of the year is dedicated to all those who strive and persist, fueled by strong desires, and in pursuit of something they aspire to achieve or a view of self, an identity, they labor to create.</p>
@@ -2958,7 +2949,7 @@ Stars Of The Lid ― Even If You&#8217;re Awake (deuxième)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_67_-_Superhuman.mp3" length="128951134" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_67_-_Superhuman.mp3" length="128951134" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -3022,7 +3013,7 @@ Helios ― Signed I Wish You Well<br />
 Stars Of The Lid ― Even If You're Awake (deuxième)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -3032,7 +3023,7 @@ Stars Of The Lid ― Even If You're Awake (deuxième)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 14 Dec 2022 05:00:45 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_66_-_This_Is_Love.mp3</guid>
 					<description><![CDATA[
 
 <p>Wishing you a happy holiday season. In the words of Coldplay's masterpiece track that inspired this mix: "In the end, it's all about the love you're sending out." And this one goes out to all of you &#x1f48c;</p>
@@ -3136,7 +3127,7 @@ Anton Sanko ― A Short Conversation</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_66_-_This_Is_Love.mp3" length="131531638" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_66_-_This_Is_Love.mp3" length="131531638" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -3202,7 +3193,7 @@ Hammock ― Silencia<br />
 Anton Sanko ― A Short Conversation<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -3212,7 +3203,7 @@ Anton Sanko ― A Short Conversation<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Tue, 15 Nov 2022 05:00:07 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_64_65_-_Sentimental_Journey.mp3</guid>
 					<description><![CDATA[
 
 <p>Nov 15 is Uplifting Pills' birthday, and this year it's turning 6! The two series, Chill Pills and <a href="http://calm.upliftingpills.com">Calm Pills</a>, have come a long way since their humble beginnings, both in quality and reach. What a magnificent journey this continues to be and what a privilege to reach more and more likeminded listeners every day. I'm also happy to report the combined shows are now clocking in ~160,000 worldwide downloads a month! &#x1f605;</p>
@@ -3364,7 +3355,7 @@ John H. Clarke ― Un Tren</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_64_65_-_Sentimental_Journey.mp3" length="270996508" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_64_65_-_Sentimental_Journey.mp3" length="270996508" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -3455,7 +3446,7 @@ Sine ― Dreamin<br />
 01:47:10<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -3465,7 +3456,7 @@ Sine ― Dreamin<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 19 Oct 2022 02:02:55 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_63_-_Live_for_Another_Day.mp3</guid>
 					<description><![CDATA[
 
 <p>Seeing <a href="https://hollowcoves.com/">Hollow Coves</a> live for the first time this year was a jolt of inspiration to craft this mix. Their incredibly uplifting music is a gift to this world, and I wanted to extend it with a wrapping of my own. A line up of amazing artists and hand-picked soul-soothing songs awaits you. Enjoy!</p>
@@ -3575,7 +3566,7 @@ Hollow Coves ― Anew (Acoustic)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_63_-_Live_for_Another_Day.mp3" length="120427193" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_63_-_Live_for_Another_Day.mp3" length="120427193" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -3644,7 +3635,7 @@ Paper Ocean ― we'll be ok<br />
 Hollow Coves ― Anew (Acoustic)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -3654,7 +3645,7 @@ Hollow Coves ― Anew (Acoustic)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 19 Sep 2022 02:41:26 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_62_-_Coffee_and_Chill.mp3</guid>
 					<description><![CDATA[
 
 <p>I love coffee and I love chillout music (especially lofi), so this mix was bound to happen! I set out to infuse the two to give you the aroma of Sunday morning relaxation. Grab your favorite cup of joe and decompress with these thoughtfully curated and harmonically mixed instrumental tunes. Enjoy!</p>
@@ -3796,7 +3787,7 @@ ALLP ― Sunset in the City</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_62_-_Coffee_and_Chill.mp3" length="132602947" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_62_-_Coffee_and_Chill.mp3" length="132602947" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -3889,7 +3880,7 @@ Test Card ― We Have Helium Balloons<br />
 ALLP ― Sunset in the City<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -3899,7 +3890,7 @@ ALLP ― Sunset in the City<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 31 Aug 2022 00:34:12 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_61_-_Down_Under.mp3</guid>
 					<description><![CDATA[
 
 <p>I just came back from a month long trip in Australia. It was a marvelous first experience with many sights to remember. This mix is dedicated to all the awesome wonders of this beautiful land.</p>
@@ -4001,7 +3992,7 @@ Keith Kenniff ― Letters</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_61_-_Down_Under.mp3" length="117627063" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_61_-_Down_Under.mp3" length="117627063" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -4064,7 +4055,7 @@ Patrick O'Hearn ― The Beauty Within<br />
 Keith Kenniff ― Letters<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -4074,7 +4065,7 @@ Keith Kenniff ― Letters<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 13 Jun 2022 17:51:00 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_60_-_Last_Train_Home.mp3</guid>
 					<description><![CDATA[
 
 <p>"Here is your last chance to escape the mundane<br />
@@ -4188,7 +4179,7 @@ Yiruma ― Love</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_60_-_Last_Train_Home.mp3" length="125762730" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_60_-_Last_Train_Home.mp3" length="125762730" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -4258,7 +4249,7 @@ Skeptical ― Song For Dylan<br />
 Yiruma ― Love<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -4268,7 +4259,7 @@ Yiruma ― Love<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 08 Apr 2022 01:14:44 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_59_-_We_Are_One.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">"How do we close our eyes and fly away<br />
@@ -4408,7 +4399,7 @@ Meadows ― Where The Wild Winds Blow</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_59_-_We_Are_One.mp3" length="150002575" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_59_-_We_Are_One.mp3" length="150002575" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -4490,7 +4481,7 @@ Helios ― Dragonfly Across an Ancient Sky<br />
 Meadows ― Where The Wild Winds Blow<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -4500,7 +4491,7 @@ Meadows ― Where The Wild Winds Blow<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 18 Mar 2022 04:00:40 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_58_-_Words_of_Our_Story.mp3</guid>
 					<description><![CDATA[
 
 <p>This mix got inspired by one of my best discoveries of this year: Zane Callister, whose <em>Young Collective</em> productions and <em>UTAH</em> band music embody the uplifting spirit of Chill Pill mixes. Check him out at <a href="https://soundcloud.com/young-collective" target="_blank" rel="noopener">soundcloud.com/young-collective</a>.</p>
@@ -4620,7 +4611,7 @@ Nacho Sotomayor ― Cafe Del Mar</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_58_-_Words_of_Our_Story.mp3" length="145937069" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_58_-_Words_of_Our_Story.mp3" length="145937069" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -4671,7 +4662,7 @@ Jordan Seigel ― Eloise<br />
 32:25<br />
 Coldplay vs. Helios ― Human Heart in Hope Valley Hill (Uplift...]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -4681,7 +4672,7 @@ Coldplay vs. Helios ― Human Heart in Hope Valley Hill (Uplift...]]></itunes:su
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 25 Feb 2022 05:00:51 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_57_-_The_Perfect_Life.mp3</guid>
 					<description><![CDATA[
 
 <p>Music inspires most of my mixes, but every now and then different forms of art do, be it written or visual. This mix is inspired by the latter. A wonderful painting, called "The ocean is my happy place", from the talented, Florida-based artist <strong>Lena Belyaeva</strong> (<a href="https://www.instagram.com/lenasart2019">instagram.com/lenasart2019</a>). You can almost say her paintings are the visual version of my uplifting mixes, so I'm honored to feature her work as cover art. It really brings me so much joy every time I scroll through her paintings, and I couldn't think of a better title for the mix than the feeling her works imbued.</p>
@@ -4783,7 +4774,7 @@ Moby feat. Wayne Coyne ― The Perfect Life (Edit)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_57_-_The_Perfect_Life.mp3" length="144571177" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_57_-_The_Perfect_Life.mp3" length="144571177" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -4846,7 +4837,7 @@ John O'Callaghan vs. Neptune Project ― Rhea (Chillout Mix) (Edit)<br />
 Moby feat. Wayne Coyne ― The Perfect Life (Edit)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -4856,7 +4847,7 @@ Moby feat. Wayne Coyne ― The Perfect Life (Edit)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 09 Feb 2022 05:00:38 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_56_-_Today_Forever_Ago.mp3</guid>
 					<description><![CDATA[
 
 <p>One year apart, but it's the "forever" part that still haunts me.</p>
@@ -4984,7 +4975,7 @@ The Milk Carton Kids ― A Sea of Roses</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_56_-_Today_Forever_Ago.mp3" length="149518697" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_56_-_Today_Forever_Ago.mp3" length="149518697" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -5067,7 +5058,7 @@ Peter Broderick &amp; Machinefabriek ― Homecoming<br />
 The Milk Carton Kids ― A Sea of Roses<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -5077,7 +5068,7 @@ The Milk Carton Kids ― A Sea of Roses<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 23 Jan 2022 05:00:30 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_55_-_A_Walk_to_the_Lake.mp3</guid>
 					<description><![CDATA[
 
 <p>An ode to delightful summer days, from someone who dreads the cold :)</p>
@@ -5183,7 +5174,7 @@ Blank &amp; Jones feat. Mike Francis ― Someone Like You</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_55_-_A_Walk_to_the_Lake.mp3" length="151699332" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_55_-_A_Walk_to_the_Lake.mp3" length="151699332" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -5249,7 +5240,7 @@ Erothyme feat. Steven Polendey ― Letting Go<br />
 Blank &amp; Jones feat. Mike Francis ― Someone Like You<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -5259,7 +5250,7 @@ Blank &amp; Jones feat. Mike Francis ― Someone Like You<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 08 Jan 2022 05:00:40 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_54_-_Fabric_of_Our_Universe.mp3</guid>
 					<description><![CDATA[
 
 <p>"Deeper than any indigo sea<br />
@@ -5381,7 +5372,7 @@ Georges Delerue ― Suite (From &#8220;Rich And Famous&#8221;)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_54_-_Fabric_of_Our_Universe.mp3" length="149470224" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_54_-_Fabric_of_Our_Universe.mp3" length="149470224" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -5455,7 +5446,7 @@ Lucinda Drayton ― Fields Of Gold<br />
 Georges Delerue ― Suite (From "Rich And Famous")<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -5465,7 +5456,7 @@ Georges Delerue ― Suite (From "Rich And Famous")<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 20 Dec 2021 05:00:28 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_53_-_Yellow.mp3</guid>
 					<description><![CDATA[
 
 <p>Last mix of 2021. I named it <em>Yellow</em> not only after the amazing chillout cover of Coldplay's song you'll hear here, but also because I want to look forward to next year with positive intent. It hasn't been an easy year especially with the loss of my best friend to COVID early on. Alas, such is life. Loss is inevitable, but we choose how to carry it forward with us as we honor their memory by living the life they would have wished for us.</p>
@@ -5569,7 +5560,7 @@ Luis M Deltell ― Brothers</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_53_-_Yellow.mp3" length="146802484" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_53_-_Yellow.mp3" length="146802484" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -5634,7 +5625,7 @@ Lindsey Stirling ― Song Of The Caged Bird<br />
 Luis M Deltell ― Brothers<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -5644,7 +5635,7 @@ Luis M Deltell ― Brothers<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 26 Nov 2021 05:00:50 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_52_-_Burning_Heart.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">Rays ignite the shadows<br />
@@ -5786,7 +5777,7 @@ David Lanz ― Wings To Altair</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_52_-_Burning_Heart.mp3" length="167887781" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_52_-_Burning_Heart.mp3" length="167887781" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -5871,7 +5862,7 @@ Painted Water ― Ilana's Mansion<br />
 David Lanz ― Wings To Altair<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -5881,7 +5872,7 @@ David Lanz ― Wings To Altair<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 13 Nov 2021 15:17:10 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_51_-_LaLa_Land.mp3</guid>
 					<description><![CDATA[
 
 <p>"We stumbled on a view that's tailor-made for two"</p>
@@ -5988,7 +5979,7 @@ Ulrich Schnauss ― Blumenthal</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_51_-_LaLa_Land.mp3" length="156848642" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_51_-_LaLa_Land.mp3" length="156848642" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 <a title="Uplifting Pills | Instagram" href="https://www.instagram.com/upliftingpills" target="_blank" rel="noopener">Instagram</a>: 
@@ -6056,7 +6047,7 @@ Bliss ― Returning Home<br />
 Ulrich Schnauss ― Blumenthal<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -6066,7 +6057,7 @@ Ulrich Schnauss ― Blumenthal<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 14 Oct 2021 04:00:44 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_50_-_Fifty_Shades_of_Chill.mp3</guid>
 					<description><![CDATA[
 
 <p>We've made it to 50! I am so very proud of how far this show has come. Since its inception in 2016, my goal has been to produce quality uplifting chillout mixes. Every one of them, including this anniversary mix, is a true labor of love. I have so many favorites to mention here, and if you like what you hear here, there's a catalog full of them to explore.</p>
@@ -6164,7 +6155,7 @@ Andre Rieu ― Mon Amant De Saint-Jean</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_50_-_Fifty_Shades_of_Chill.mp3" length="148121087" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_50_-_Fifty_Shades_of_Chill.mp3" length="148121087" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -6225,7 +6216,7 @@ Jerez-Texas ― Paris Sous La Pluie<br />
 Andre Rieu ― Mon Amant De Saint-Jean<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -6235,7 +6226,7 @@ Andre Rieu ― Mon Amant De Saint-Jean<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 02 Oct 2021 18:08:45 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_49_-_Solitude.mp3</guid>
 					<description><![CDATA[
 
 <p>"When everything has left you, You are alone When you left everything behind that’s solitude."</p>
@@ -6309,7 +6300,7 @@ Max Melvin ― Slowburn</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_49_-_Solitude.mp3" length="153155556" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_49_-_Solitude.mp3" length="153155556" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -6363,7 +6354,7 @@ Max Melvin ― Slowburn<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 13 Sep 2021 19:43:07 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_48_-_Autumn_Leaves.mp3</guid>
 					<description><![CDATA[
 
 <p>“I hope I can be the autumn leaf, who looked at the sky and lived.<br />
@@ -6459,7 +6450,7 @@ Jose Padilla ― Adios Ayer</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_48_-_Autumn_Leaves.mp3" length="149401433" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_48_-_Autumn_Leaves.mp3" length="149401433" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -6517,7 +6508,7 @@ Hammock ― Gold Star Mothers<br />
 Jose Padilla ― Adios Ayer<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -6527,7 +6518,7 @@ Jose Padilla ― Adios Ayer<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 21 Aug 2021 22:12:24 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_47_-_Come_Away_With_Me.mp3</guid>
 					<description><![CDATA[
 
 <p>When curating and crafting a mix, sometimes two songs don't just mix well together; with some thoughtful arrangement, they are meant to be <em>played</em> together. In this mix, released <a title="Unwind (Vol 30) - Feel Good Chillout Music" href="http://www.djseroton.com/unwind-vol-30/">6 years ago</a> under my previous pseudonym <em>DJ Seroton</em>, you will hear two mashups I made of songs that are match-made in heaven. First, Allie Moss's <em>Wait It Out </em>is sandwiched between two great instrumental tracks by Ólafur Arnalds and Secret Garden. Second, Erothyme and Bliss's respective songs about gratitude combine for an amplified message.</p>
@@ -6643,7 +6634,7 @@ Solarstone &amp; Betsie Larkin ― Where Do We Go from Here</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_47_-_Come_Away_With_Me.mp3" length="148494276" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_47_-_Come_Away_With_Me.mp3" length="148494276" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -6697,7 +6688,7 @@ Sunsphere ― Sunlight<br />
 <br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -6707,7 +6698,7 @@ Sunsphere ― Sunlight<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 23 Jul 2021 00:52:39 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_46_-_Cloud_Nine.mp3</guid>
 					<description><![CDATA[
 
 <p>Back in 2015, this mix premiered <a href="https://www.friskyradio.com/show/chillout_sundays/06-07-2015" target="_blank" rel="noopener">my residency</a> on Frisky Radio's CHILL channel, under my previous pseudonym <em>DJ Seroton</em>. I had previously submitted a promo guest mix and they loved it enough to invite me to join their DJ roster. It was a big step for me and important validation of the image in which I sought to sculpt my chillout mixes, known as <em>Unwind</em> back then.</p>
@@ -6807,7 +6798,7 @@ Secret Garden ― Illumination (Edit)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_46_-_Cloud_Nine.mp3" length="148165150" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_46_-_Cloud_Nine.mp3" length="148165150" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -6838,7 +6829,7 @@ Solarstone ― 4Ever (Update Project Remix)<br />
 20:27<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -6848,7 +6839,7 @@ Solarstone ― 4Ever (Update Project Remix)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Tue, 29 Jun 2021 04:00:18 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_45_-_The_Silencer.mp3</guid>
 					<description><![CDATA[
 
 <p>Variety is the spice of life. Long time listeners of this show know that I favor heartfelt, melodic and emotionally-captivating music in my mixes, but every now and then I have my excursions into something purely fun and playful. Case in point this mix. It was featured on Guido's Lounge Café on Mixcloud (big thanks to my friend Guido for hosting it) and it reached #1 in global chillout, lounge and downtempo charts:</p>
@@ -6962,7 +6953,7 @@ A L E X ― Don&#8217;t Mess Me Up When I&#8217;m Tryin&#8217; to Summon Bahamut
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_45_-_The_Silencer.mp3" length="144324908" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_45_-_The_Silencer.mp3" length="144324908" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7035,7 +7026,7 @@ Jakaber ― Emptiness (Excerpt)<br />
 A L E X ― Don't Mess Me Up When I'm Tryin' to Summon Bahamut<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 		<item>
@@ -7045,7 +7036,7 @@ A L E X ― Don't Mess Me Up When I'm Tryin' to Summon Bahamut<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 06 Jun 2021 23:59:59 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_44_-_One.mp3</guid>
 					<description><![CDATA[
 
 <p>This year marks 10 years since I started producing professional music mixes, and this was my very first mix, released under my previous pseudonym <a title="DJ Seroton" href="http://www.djseroton.com/" target="_blank" rel="noopener"><em>DJ Seroton</em></a>.</p>
@@ -7131,7 +7122,7 @@ Jon Hopkins ― Light Through The Veins</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_44_-_One.mp3" length="161928069" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_44_-_One.mp3" length="161928069" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7183,7 +7174,7 @@ Coldplay ― The Escapist<br />
 Jon Hopkins ― Light Through The Veins<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:06:40</itunes:duration>
 	</item>
@@ -7194,7 +7185,7 @@ Jon Hopkins ― Light Through The Veins<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 21 May 2021 02:21:44 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_43_-_You_Move_Me.mp3</guid>
 					<description><![CDATA[
 
 <p>I dedicate this mix to the wonderful people in our lives, past and present, who inspire and move us. They move us to live, love and laugh. They compel out the best version of us, often decaying beneath layers of stagnation. They color our world with hope for a better future and contentment for our present blessings.</p>
@@ -7320,7 +7311,7 @@ Alex Fox ― Guitar On Fire (Latin Disco Version)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_43_-_You_Move_Me.mp3" length="180135871" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_43_-_You_Move_Me.mp3" length="180135871" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7396,7 +7387,7 @@ Spiller ― Groovejet (If This Ain't Love) (Extended Vocal Mix)<br />
 Alex Fox ― Guitar On Fire (Latin Disco Version)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:14:15</itunes:duration>
 	</item>
@@ -7407,7 +7398,7 @@ Alex Fox ― Guitar On Fire (Latin Disco Version)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 08 May 2021 04:00:40 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_42_-_From_Within.mp3</guid>
 					<description><![CDATA[
 
 <p>This mix is inspired by the Epic45 track <em>The Future Is Blinding</em> and is themed around feeling content with what we have and finding happiness within. We get stuck in a vicious cycle of desperately wanting something that we think will make us happy, and pursuing it tirelessly in the hopes of attaining it. Once and if we do, and after we've adapted to it, the cycle starts again with something else that keeps us on our toes, forgetting to cherish the good life we already have.</p>
@@ -7503,7 +7494,7 @@ Vangelis ― Ballard</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_42_-_From_Within.mp3" length="128980150" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_42_-_From_Within.mp3" length="128980150" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7553,7 +7544,7 @@ John H. Clarke ― Cielo<br />
 Vangelis ― Ballard<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>53:02</itunes:duration>
 	</item>
@@ -7564,7 +7555,7 @@ Vangelis ― Ballard<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 22 Apr 2021 04:00:34 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_41_-_Priceless_Jewel.mp3</guid>
 					<description><![CDATA[
 <hr />
 <blockquote><p>Imagine Earth restored to her real beauty<br />
@@ -7662,7 +7653,7 @@ Alexander V. Mogilco ― La Brise De L&#8217;amour</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_41_-_Priceless_Jewel.mp3" length="152721559" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_41_-_Priceless_Jewel.mp3" length="152721559" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7721,7 +7712,7 @@ Reuben Halsey ― At The End We Find Peace<br />
 Alexander V. Mogilco ― La Brise De L'amour<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:02:36</itunes:duration>
 	</item>
@@ -7732,7 +7723,7 @@ Alexander V. Mogilco ― La Brise De L'amour<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 07 Apr 2021 04:00:15 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_40_-_Thank_You_for_All_of_It.mp3</guid>
 					<description><![CDATA[
 
 <p>"The greatest tribute to the dead is not grief, but gratitude," Thornton Wilder once wrote.</p>
@@ -7850,7 +7841,7 @@ the album leaf ― Tied Knots</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_40_-_Thank_You_for_All_of_It.mp3" length="142865300" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_40_-_Thank_You_for_All_of_It.mp3" length="142865300" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -7902,7 +7893,7 @@ Sarah McLachlan ― When She Loved Me<br />
 32:30<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>58:53</itunes:duration>
 	</item>
@@ -7913,7 +7904,7 @@ Sarah McLachlan ― When She Loved Me<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 11 Mar 2021 05:00:24 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_39_-_Goodbye_My_Friend_-_Tribute_to_Chris_Magwood_13_1_1985_9_2_2021.mp3</guid>
 					<description><![CDATA[
 
 <p>On the eve of the 1st anniversary of when COVID-19 was declared a pandemic, I mourn the loss of my best friend who lost his short-lived fight to it last month. I made this mix in an attempt to process my shock, my disbelief that years of talking to him <em>every single day</em> have been undone, and came to an indisputable irreversible end, in a matter of a week. He was my rock through thick and thin and I never imagined losing him this soon, at the young age of 36.</p>
@@ -8059,7 +8050,7 @@ J. Ralph Feat. Scarlett Johansson &amp; Joshua Bell ― Before My Time</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_39_-_Goodbye_My_Friend_-_Tribute_to_Chris_Magwood_13_1_1985_9_2_2021.mp3" length="156627704" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_39_-_Goodbye_My_Friend_-_Tribute_to_Chris_Magwood_13_1_1985_9_2_2021.mp3" length="156627704" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8107,7 +8098,7 @@ Spheriá ― Reminiscent Of Spring<br />
 15:23<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:04:16</itunes:duration>
 	</item>
@@ -8118,7 +8109,7 @@ Spheriá ― Reminiscent Of Spring<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 16 Jan 2021 05:00:33 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_38_-_Imagine.mp3</guid>
 					<description><![CDATA[
 
 <p>This mix is dedicated to all people who dream of a better world, one without the conflicts and fractions that plagued our world today.</p>
@@ -8218,7 +8209,7 @@ ATB ― Trilogy (The Final Chapter)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_38_-_Imagine.mp3" length="141345243" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_38_-_Imagine.mp3" length="141345243" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8259,7 +8250,7 @@ Enya ― Hope Has A Place<br />
 27:15<br />
 ]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>58:03</itunes:duration>
 	</item>
@@ -8270,7 +8261,7 @@ Enya ― Hope Has A Place<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 01 Jan 2021 05:00:38 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_37_-_I_Will_Rise_Up_Now.mp3</guid>
 					<description><![CDATA[
 
 <p>Happy new year everyone!</p>
@@ -8390,7 +8381,7 @@ Alejandro De Pinedo ― Wonderland</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_37_-_I_Will_Rise_Up_Now.mp3" length="146494073" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_37_-_I_Will_Rise_Up_Now.mp3" length="146494073" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8467,7 +8458,7 @@ Guggenz ― This Love I've Met<br />
 Alejandro De Pinedo ― Wonderland<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:00</itunes:duration>
 	</item>
@@ -8478,7 +8469,7 @@ Alejandro De Pinedo ― Wonderland<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 20 Dec 2020 05:00:02 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_36_-_My_Secret_Life.mp3</guid>
 					<description><![CDATA[
 
 <p>I released this mix <a href="http://www.djseroton.com/unwind-vol-2/" target="_blank" rel="noopener noreferrer">9 years ago</a> under my previous pseudonym <em>DJ Seroton</em> in a series called <a href="http://www.djseroton.com/chillout/" target="_blank" rel="noopener noreferrer">Unwind</a>.  It was inspired by the first track, <em>In My Secret Life</em>, by the late Leonard Cohen.</p>
@@ -8576,7 +8567,7 @@ Enigma ― Goodbye Milky Way</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_36_-_My_Secret_Life.mp3" length="152234050" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_36_-_My_Secret_Life.mp3" length="152234050" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8624,7 +8615,7 @@ Corderoy ― Born Again<br />
 41:03<br />
 Vargo ― Relax (Blank &amp; Jones,]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:02:20</itunes:duration>
 	</item>
@@ -8635,7 +8626,7 @@ Vargo ― Relax (Blank &amp; Jones,]]></itunes:summary>
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2020 23:45:11 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_35_-_Thick_As_Thieves.mp3</guid>
 					<description><![CDATA[
 
 <p>Most mixes I create are typically inspired by a single song that I hear and feel strongly about creating a themed mix around. This one, however, has two sources of inspiration.</p>
@@ -8743,7 +8734,7 @@ Hans Zimmer, David Fleming, Derek Trucks, Nile Marr &amp; Tina Guo ― Steel In 
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_35_-_Thick_As_Thieves.mp3" length="162631558" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_35_-_Thick_As_Thieves.mp3" length="162631558" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8810,7 +8801,7 @@ Aaron Zigman ― PEACE, WE SHOULD GO<br />
 61:59<br />
 Hans Zimmer, David Fleming,]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:06:43</itunes:duration>
 	</item>
@@ -8821,7 +8812,7 @@ Hans Zimmer, David Fleming,]]></itunes:summary>
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 26 Sep 2020 04:00:59 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_34_-_Turn_Back_Time.mp3</guid>
 					<description><![CDATA[
 
 <p>This is a throwback mix <a href="http://www.djseroton.com/unwind-vol-2/" target="_blank" rel="noopener noreferrer">released 5 years ago</a> under my previous pseudonym <em>DJ Seroton</em> in a series called <a href="http://www.djseroton.com/chillout/" target="_blank" rel="noopener noreferrer">Unwind</a>.</p>
@@ -8927,7 +8918,7 @@ Ensoul ― Fire</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_34_-_Turn_Back_Time.mp3" length="145590779" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_34_-_Turn_Back_Time.mp3" length="145590779" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -8981,7 +8972,7 @@ DeYarmond Edison vs. All India Radio ― Lucky My Whole Life Long (DJ Seroton Ma
 38:39<br />
 Constance Demby ― Eternal Return (Unfolding, Enfolding,]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:57</itunes:duration>
 	</item>
@@ -8992,7 +8983,7 @@ Constance Demby ― Eternal Return (Unfolding, Enfolding,]]></itunes:summary>
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 05 Sep 2020 04:00:47 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_33_-_Arms_Of_The_Angel.mp3</guid>
 					<description><![CDATA[
 <hr />
 <blockquote><p>"May your dreams bring you peace in the darkness,<br />
@@ -9106,7 +9097,7 @@ Sade ― The Sweetest Gift</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_33_-_Arms_Of_The_Angel.mp3" length="147155926" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_33_-_Arms_Of_The_Angel.mp3" length="147155926" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -9177,7 +9168,7 @@ Cousin Silas ― Dagmar Dreams<br />
 Sade ― The Sweetest Gift<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:39</itunes:duration>
 	</item>
@@ -9188,7 +9179,7 @@ Sade ― The Sweetest Gift<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 22 Aug 2020 04:00:18 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_32_-_Melting_Our_Colors.mp3</guid>
 					<description><![CDATA[
 <hr />
 <blockquote><p>We are all painters<br />
@@ -9328,7 +9319,7 @@ Olan Mill ― Postponed Mindfulness</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_32_-_Melting_Our_Colors.mp3" length="139751068" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_32_-_Melting_Our_Colors.mp3" length="139751068" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -9412,7 +9403,7 @@ Olan Mill ― Postponed Mindfulness<br />
 4lienetic ― Mistakes (Rework)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>57:14</itunes:duration>
 	</item>
@@ -9423,7 +9414,7 @@ Olan Mill ― Postponed Mindfulness<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 17 Aug 2020 04:00:24 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_31_-_Marseille.mp3</guid>
 					<description><![CDATA[
 
 <p>This is a throwback mix <a href="http://www.djseroton.com/unwind-vol-25-guest-mix-on-special-chill-session/" target="_blank" rel="noopener noreferrer">released 6 years ago</a> under my previous pseudonym <em>DJ Seroton</em> in a series called <a href="http://www.djseroton.com/chillout/" target="_blank" rel="noopener noreferrer"><em>Unwind</em></a>. It was a 30-min guest mix I did for a Chillout show that I loved called <a title="Dave Harrigan &#124; Special Chill Session on Facebook" href="https://www.facebook.com/daveharriganmusic" target="_blank" rel="noopener noreferrer">Special Chill Session</a>, created by Dave Harrigan. It's inspired by the sensation one would get when enjoying the beaches of France's second largest city: <a title="Beaches in Marseille France" href="http://marseille.ca/attractions/marseille-beaches.html" target="_blank" rel="noopener noreferrer">Marseille</a>. I had fun hand picking and mixing the track list of this mix, and I hope you enjoy it on your next beach getaway.</p>
@@ -9477,7 +9468,7 @@ DJ San Martino ― Velvet Dreams</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_31_-_Marseille.mp3" length="78770224" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_31_-_Marseille.mp3" length="78770224" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -9504,7 +9495,7 @@ Royspop ― Mid Summer Nights (Luxury Deluxe Mix)<br />
 DJ San Martino ― Velvet Dreams<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>31:45</itunes:duration>
 	</item>
@@ -9515,7 +9506,7 @@ DJ San Martino ― Velvet Dreams<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 12 Jul 2020 04:00:59 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_30_-_Night_and_Chill.mp3</guid>
 					<description><![CDATA[
 
 <p>With this mix, I want to invite you to fall in love with a style of chillout music called <em>Chillhop.</em> It's a style that brings together lofi hip hop beats with a rather jazzy and relaxed feel.</p>
@@ -9635,7 +9626,7 @@ Greg Haines ― Better</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_30_-_Night_and_Chill.mp3" length="147602613" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_30_-_Night_and_Chill.mp3" length="147602613" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -9712,7 +9703,7 @@ Ben Woods ― A Vacant Stream of Light (Excerpt)<br />
 Greg Haines ― Better<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:33</itunes:duration>
 	</item>
@@ -9723,7 +9714,7 @@ Greg Haines ― Better<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 07 Jun 2020 04:00:02 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_29_-_Touch_the_Ground.mp3</guid>
 					<description><![CDATA[
 
 <p>“Promise of New Beginnings Among Old Endings”, a beautiful upbeat track by the talented producer <a href="https://soundcloud.com/fortroad">Fort Road</a>, has inspired me to create a mix themed around our deep-rooted desire to be free from oppression and be in control of our destiny.</p>
@@ -9823,7 +9814,7 @@ Adam Fielding ― For What Remains</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_29_-_Touch_the_Ground.mp3" length="150136309" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_29_-_Touch_the_Ground.mp3" length="150136309" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -9863,7 +9854,7 @@ Christina Perri ― Jar Of Hearts (Official Karaoke Version)<br />
 31:31<br />
 Fort Road ― And Just Like That,]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:01:52</itunes:duration>
 	</item>
@@ -9874,7 +9865,7 @@ Fort Road ― And Just Like That,]]></itunes:summary>
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 20 Apr 2020 23:24:04 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_28_-_Blossom.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p class="single-quote" style="text-align: center !important;">Blossom by blossom the spring begins.</p>
@@ -9980,7 +9971,7 @@ Michael Hoppe ― Renouncement</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_28_-_Blossom.mp3" length="148779545" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_28_-_Blossom.mp3" length="148779545" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10046,7 +10037,7 @@ David Sylvian ― Darkest Dreaming<br />
 Michael Hoppe ― Renouncement<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:53</itunes:duration>
 	</item>
@@ -10057,7 +10048,7 @@ Michael Hoppe ― Renouncement<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 12 Apr 2020 11:00:16 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_27_-_Ray_of_Hope.mp3</guid>
 					<description><![CDATA[
 
 <p>"We need to have music that contributes to the well-being of the spirit. Music that cradles people's lives and makes things a little easier. That's what I try to do, and what I want to do. You don't want to close the door on hope." – Merle Haggard</p>
@@ -10169,7 +10160,7 @@ John H. Clarke ― Tierra</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_27_-_Ray_of_Hope.mp3" length="139626496" type="audio/mpeg" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_27_-_Ray_of_Hope.mp3" length="139626496" type="audio/mpeg"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10240,7 +10231,7 @@ A.R. Rahman ― Breakfast For Mom / Just Be People<br />
 John H. Clarke ― Tierra<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>57:35</itunes:duration>
 	</item>
@@ -10251,7 +10242,7 @@ John H. Clarke ― Tierra<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 22 Mar 2020 04:00:42 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_26_-_A_Happy_Place.mp3</guid>
 					<description><![CDATA[
 
 <p>What is your happy place? For me, it’s really a state of mind. It can be sparked by a place, person or even a memory that brings me joy. I wanted this mix to be the soundtrack to that; a mix to uplift us and give us hope for a better tomorrow.</p>
@@ -10353,7 +10344,7 @@ KISNOU &amp; Kaj ― Where Our Story Ends</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_26_-_A_Happy_Place.mp3" length="150155890" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_26_-_A_Happy_Place.mp3" length="150155890" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10416,7 +10407,7 @@ Adam Fielding ― For What Remains (Ambient) (Edit)<br />
 KISNOU &amp; Kaj ― Where Our Story Ends<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:01:27</itunes:duration>
 	</item>
@@ -10427,7 +10418,7 @@ KISNOU &amp; Kaj ― Where Our Story Ends<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 15 Mar 2020 04:00:06 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_25_-_Holiday.mp3</guid>
 					<description><![CDATA[
 
 <p>Many of us were hoping for a nice little spring break but instead were told to lay low until this virus outbreak is under control. When you can't travel for a holiday, this mix hopefully gives you the soundtrack of one. It starts off with the classic 'Holiday' by the Scorpions, and then progresses through a mix of upbeat and mellow chillout tunes that are hand-picked to give you the feeling of being in a different place, filled with new experiences, culture and different sounds of music.</p>
@@ -10515,7 +10506,7 @@ ATB ― Distant Earth</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_25_-_Holiday.mp3" length="171272192" type="audio/mpeg" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_25_-_Holiday.mp3" length="171272192" type="audio/mpeg"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10568,7 +10559,7 @@ Bliss ― Breathe<br />
 ATB ― Distant Earth<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:10:39</itunes:duration>
 	</item>
@@ -10579,7 +10570,7 @@ ATB ― Distant Earth<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 12 Feb 2020 00:37:06 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_24_-_Midnight_Forest.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">I’m lonely, walking through<br />
@@ -10701,7 +10692,7 @@ Angèle Dubeau &amp; La Pietà ― I giorni</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_24_-_Midnight_Forest.mp3" length="134868269" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_24_-_Midnight_Forest.mp3" length="134868269" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10773,18 +10764,18 @@ Alexi Murdoch ― Orange Sky<br />
 Angèle Dubeau &amp; La Pietà ― I giorni<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>55:13</itunes:duration>
 	</item>
 		<item>
-		<title>Guido&#039;s Lounge Café</title>
+		<title>Guido's Lounge Café</title>
 		<link>https://archive.org/details/ChillPills</link>
 					
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 15 Jan 2020 05:00:57 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_23_-_Guest_Mix_On_Guidos_Lounge_Cafe.mp3</guid>
 					<description><![CDATA[
 
 <p>I have been a fan of <a href="https://www.mixcloud.com/Jazzmo/">Guido's lounge mixes</a> ever since I developed a passion for mixing back in 2011. He is such a great musician, DJ and above all a supportive friend. He graciously accepted my invitation to guest mix on his show on Mixcloud. To my amazement and delight, this mix has topped the charts less than a week since its release! If you enjoy the mix of chillout and lounge tunes presented here, be sure to check out Guido's vast library of quality lounge mixes that he ever so expertly curates and produces.</p>
@@ -10889,7 +10880,7 @@ Clarice Jensen, Ben Russell, Yuki Numata Resnick &amp; Max Richter ― Dream 13 
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_23_-_Guest_Mix_On_Guidos_Lounge_Cafe.mp3" length="151257395" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_23_-_Guest_Mix_On_Guidos_Lounge_Cafe.mp3" length="151257395" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -10955,7 +10946,7 @@ Stray Theories ― The Moment I Need You<br />
 Clarice Jensen, Ben Russell, Yuki Numata Resnick &amp; Max Richter ― Dream 13 (Short Edit)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:02:05</itunes:duration>
 	</item>
@@ -10966,7 +10957,7 @@ Clarice Jensen, Ben Russell, Yuki Numata Resnick &amp; Max Richter ― Dream 13 
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 27 Oct 2019 13:44:10 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_22_-_Gravity.mp3</guid>
 					<description><![CDATA[
 
 <p>This mix is inspired by Jim Carrey's <a href="https://www.graduationwisdom.com/speeches/0150-Jim-Carrey-Graduation-Speech-2014.htm" target="_blank" rel="noopener noreferrer">2014 commencement speech</a> at the Maharishi University of Management:</p>
@@ -11062,7 +11053,7 @@ Alexandr Fullin feat. James Joshua Otto ― Hush</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_22_-_Gravity.mp3" length="143765790" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_22_-_Gravity.mp3" length="143765790" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -11121,7 +11112,7 @@ Talquin ― Waking<br />
 Alexandr Fullin feat. James Joshua Otto ― Hush<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:05</itunes:duration>
 	</item>
@@ -11132,7 +11123,7 @@ Alexandr Fullin feat. James Joshua Otto ― Hush<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 22 Sep 2019 03:05:51 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_21_-_Umbrella.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">Whether rain, shine, celebration or gloom;<br />
@@ -11243,7 +11234,7 @@ Alexi Murdoch ― Crinan Wood</p>
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_21_-_Umbrella.mp3" length="144936427" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_21_-_Umbrella.mp3" length="144936427" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -11311,7 +11302,7 @@ Josh Leake ― Young Summer<br />
 Alexi Murdoch ― Crinan Wood<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:27</itunes:duration>
 	</item>
@@ -11322,7 +11313,7 @@ Alexi Murdoch ― Crinan Wood<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 21 Oct 2018 16:00:49 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_20_-_Blue_Caf%C3%A9.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">Here’s my way now<br />
@@ -11446,7 +11437,7 @@ Craig Armstrong ― Talk with Dad</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_20_-_Blue_Caf%C3%A9.mp3" length="147709669" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_20_-_Blue_Caf%C3%A9.mp3" length="147709669" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -11521,7 +11512,7 @@ Max Richter ― Whale Window Hotel<br />
 Craig Armstrong ― Talk with Dad<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:27</itunes:duration>
 	</item>
@@ -11532,7 +11523,7 @@ Craig Armstrong ― Talk with Dad<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 27 Jun 2018 23:33:48 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_19_-_Soul_Asylum.mp3</guid>
 					<description><![CDATA[
 
 <p>Make me forget, take me away.<br />
@@ -11660,7 +11651,7 @@ Aurora ― Half The World Away</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_19_-_Soul_Asylum.mp3" length="144208329" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_19_-_Soul_Asylum.mp3" length="144208329" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -11741,7 +11732,7 @@ Jóhann Jóhannsson ― By The Roes, And By The Hinds Of The Field<br />
 Aurora ― Half The World Away<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:06</itunes:duration>
 	</item>
@@ -11752,7 +11743,7 @@ Aurora ― Half The World Away<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Wed, 11 Apr 2018 04:00:32 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_18_-_Lounge_Edition_6B4CD8D7-80A9-4CF0-9C45-CF0F97F59A50.mp3</guid>
 					<description><![CDATA[
 
 <p>I love some good uplifting vocals set to captivating melodies, but sometimes the mood calls for purely instrumental music that don't command too much of your attention. This mix marks my first foray into the world of lounge music, with a perfect blend of intoxicating grooves for your foot-tapping pleasure!</p>
@@ -11841,7 +11832,7 @@ Patrick Saussois &amp; Alma Sinti ― Amour, mon cher Amour</p>
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_18_-_Lounge_Edition_6B4CD8D7-80A9-4CF0-9C45-CF0F97F59A50.mp3" length="147012404" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_18_-_Lounge_Edition_6B4CD8D7-80A9-4CF0-9C45-CF0F97F59A50.mp3" length="147012404" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -11895,7 +11886,7 @@ Alessandro Boschi ― Sentosa<br />
 Patrick Saussois &amp; Alma Sinti ― Amour, mon cher Amour<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:32</itunes:duration>
 	</item>
@@ -11906,7 +11897,7 @@ Patrick Saussois &amp; Alma Sinti ― Amour, mon cher Amour<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 25 Feb 2018 05:00:56 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_17_-_Set_Sail_D2807F1E-3361-4295-A40D-80EC6AC74033.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">Life seems like a river you know.<br />
@@ -12019,7 +12010,7 @@ Michael Hoppé feat. Heidi Fielding &amp; Harold Moses ― Farewell, for viola, 
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_17_-_Set_Sail_D2807F1E-3361-4295-A40D-80EC6AC74033.mp3" length="144573783" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_17_-_Set_Sail_D2807F1E-3361-4295-A40D-80EC6AC74033.mp3" length="144573783" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -12085,7 +12076,7 @@ Dj Rostej ― Changes<br />
 Michael Hoppé feat. Heidi Fielding &amp; Harold Moses ― Farewell, for viola, soprano &amp; keyboards<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:29</itunes:duration>
 	</item>
@@ -12096,7 +12087,7 @@ Michael Hoppé feat. Heidi Fielding &amp; Harold Moses ― Farewell, for viola, 
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 25 Jan 2018 05:00:51 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_16_-_Wonderful_Life_D60D0E64-239C-442F-8A2A-507CF9E42085.mp3</guid>
 					<description><![CDATA[
 
 <p>To live a wonderful life, create more, buy less, hug more, scold less, give more, take less, forgive more, worry less, and be grateful everyday for life.</p>
@@ -12192,7 +12183,7 @@ The Cinematic Orchestra ― Opening Titles</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_16_-_Wonderful_Life_D60D0E64-239C-442F-8A2A-507CF9E42085.mp3" length="140695426" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_16_-_Wonderful_Life_D60D0E64-239C-442F-8A2A-507CF9E42085.mp3" length="140695426" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -12251,7 +12242,7 @@ Gary B ― Life Is Beautiful<br />
 The Cinematic Orchestra ― Opening Titles<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>57:55</itunes:duration>
 	</item>
@@ -12262,7 +12253,7 @@ The Cinematic Orchestra ― Opening Titles<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 25 Dec 2017 05:00:50 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_15_-_Opalescent_D044C6D8-AAB9-4F4D-BAF7-2D4310913B85.mp3</guid>
 					<description><![CDATA[
 
 <p>Summing up the depth of intrigue opal embodies, Terri Guillemets once said: "There are worlds in an opal." In every Uplifting Pills mix, I set out to create the musical equivalent of an opal, with songs that shine together in incredible union to color a picture of hope and cure a melancholic heart.</p>
@@ -12365,7 +12356,7 @@ daniel robert lahey ― Afternoon Sun</p>
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_15_-_Opalescent_D044C6D8-AAB9-4F4D-BAF7-2D4310913B85.mp3" length="147105371" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_15_-_Opalescent_D044C6D8-AAB9-4F4D-BAF7-2D4310913B85.mp3" length="147105371" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -12431,7 +12422,7 @@ Sigur Rós ― Fjögur píanó<br />
 daniel robert lahey ― Afternoon Sun<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:00</itunes:duration>
 	</item>
@@ -12442,7 +12433,7 @@ daniel robert lahey ― Afternoon Sun<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 25 Nov 2017 05:00:19 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_14_-_Yearning_for_the_Past_271C4D54-98B6-4EA2-A257-21C38D28D2C6.mp3</guid>
 					<description><![CDATA[
 
 <p>"Ever wonder what it would be like if there were no time<br />
@@ -12560,7 +12551,7 @@ Lerry Müller feat. Anetta Grant ― Dreaming (Original Mix)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_14_-_Yearning_for_the_Past_271C4D54-98B6-4EA2-A257-21C38D28D2C6.mp3" length="155133731" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_14_-_Yearning_for_the_Past_271C4D54-98B6-4EA2-A257-21C38D28D2C6.mp3" length="155133731" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -12633,7 +12624,7 @@ Peter Pearson ― Sunset Trip<br />
 Lerry Müller feat. Anetta Grant ― Dreaming (Original Mix)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:03:41</itunes:duration>
 	</item>
@@ -12644,7 +12635,7 @@ Lerry Müller feat. Anetta Grant ― Dreaming (Original Mix)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 07 Sep 2017 22:58:03 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_13_-_Journeys_of_a_Dreamer_F5F4E290-519C-4B74-B520-2466017EDCB3.mp3</guid>
 					<description><![CDATA[<p>Lay perfectly still<br />
 and wait until the bass makes your face vibrate.<br />
 Mindfolds on in perfect darkness<br />
@@ -12764,7 +12755,7 @@ Erik Wøllo &amp; Bernhard Wostheinrich ― Midnight Sun</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_13_-_Journeys_of_a_Dreamer_F5F4E290-519C-4B74-B520-2466017EDCB3.mp3" length="146440740" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_13_-_Journeys_of_a_Dreamer_F5F4E290-519C-4B74-B520-2466017EDCB3.mp3" length="146440740" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[Lay perfectly still<br />
 and wait until the bass makes your face vibrate.<br />
@@ -12837,7 +12828,7 @@ Erik Wøllo &amp; Bernhard Wostheinrich ― Midnight Sun<br />
 Ólafur Arnalds &amp; Nils Frahm ― 01:41<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:05</itunes:duration>
 	</item>
@@ -12848,7 +12839,7 @@ Erik Wøllo &amp; Bernhard Wostheinrich ― Midnight Sun<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 07 Aug 2017 23:08:11 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_12_-_Island_of_the_Mind_6F779460-24AC-47AB-AEC9-F7BE7C34DFDC.mp3</guid>
 					<description><![CDATA[
 
 <p>In the back of the heart, there is always an island<br />
@@ -12964,7 +12955,7 @@ Elskavon ― Absent Regrets</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_12_-_Island_of_the_Mind_6F779460-24AC-47AB-AEC9-F7BE7C34DFDC.mp3" length="141622012" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_12_-_Island_of_the_Mind_6F779460-24AC-47AB-AEC9-F7BE7C34DFDC.mp3" length="141622012" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13035,7 +13026,7 @@ Stacey Kent ― What A Wonderful World<br />
 Elskavon ― Absent Regrets<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>58:19</itunes:duration>
 	</item>
@@ -13046,7 +13037,7 @@ Elskavon ― Absent Regrets<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 08 Jul 2017 04:00:20 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_11_-_Morning_Miracles_EB2B5A64-38DD-40B3-96EC-3266A9D177C6.mp3</guid>
 					<description><![CDATA[
 
 <p>"It is the subtle, little everyday things which go unnoticed that can become the most meaningful. The heat of the sunlight that dances across your skin, or the morning dew that promises a fresh start to a brand new day, a brilliant day.</p>
@@ -13148,7 +13139,7 @@ Lowercase Noises ― 22</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_11_-_Morning_Miracles_EB2B5A64-38DD-40B3-96EC-3266A9D177C6.mp3" length="145826991" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_11_-_Morning_Miracles_EB2B5A64-38DD-40B3-96EC-3266A9D177C6.mp3" length="145826991" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13213,7 +13204,7 @@ Erik Wøllo ― A Sublime Place<br />
 Lowercase Noises ― 22<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:00</itunes:duration>
 	</item>
@@ -13224,7 +13215,7 @@ Lowercase Noises ― 22<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Fri, 09 Jun 2017 00:30:13 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_10_-_New_Beginnings_0711CD74-C7DC-45C2-B5B0-62F595F7DCFA.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center;">"There will come a time when you believe everything is finished. That will be the beginning."<br />
@@ -13320,7 +13311,7 @@ Den Russ ― Hold Me</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_10_-_New_Beginnings_0711CD74-C7DC-45C2-B5B0-62F595F7DCFA.mp3" length="143292406" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_10_-_New_Beginnings_0711CD74-C7DC-45C2-B5B0-62F595F7DCFA.mp3" length="143292406" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13378,7 +13369,7 @@ Sam Smith ― Stay With Me (Nelsaan Chillout Remix)<br />
 Den Russ ― Hold Me<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>58:49</itunes:duration>
 	</item>
@@ -13389,7 +13380,7 @@ Den Russ ― Hold Me<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sun, 30 Apr 2017 04:00:02 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_9_-_Reminiscenes_2567BFB7-3512-48AD-B422-26EE5C2AEAF0.mp3</guid>
 					<description><![CDATA[
 <hr />
 <p style="text-align: center !important;">A nostalgic soundtrack for a rainy day.</p>
@@ -13509,7 +13500,7 @@ Doris Day ― Till We Meet Again</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_9_-_Reminiscenes_2567BFB7-3512-48AD-B422-26EE5C2AEAF0.mp3" length="143484395" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_9_-_Reminiscenes_2567BFB7-3512-48AD-B422-26EE5C2AEAF0.mp3" length="143484395" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13579,7 +13570,7 @@ Alan Moorhouse ― Moonlight Magic<br />
 Doris Day ― Till We Meet Again<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>58:58</itunes:duration>
 	</item>
@@ -13590,7 +13581,7 @@ Doris Day ― Till We Meet Again<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Tue, 04 Apr 2017 04:46:20 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_8_-_Wish_You_Were_Here_62C2CC06-98EA-4BB5-B9DB-29E60821BC72.mp3</guid>
 					<description><![CDATA[
 
 <p>It’s extraordinarily difficult to find replacements for the old friends we've had when we were younger. These are the people who “knew us when”, people with whom we shared many experiences and who helped shape the person we are today. This mix is a nostalgic celebration of the precious times we had with these unforgettable people.</p>
@@ -13686,7 +13677,7 @@ Tony Anderson ― Against the Odds</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_8_-_Wish_You_Were_Here_62C2CC06-98EA-4BB5-B9DB-29E60821BC72.mp3" length="146236057" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_8_-_Wish_You_Were_Here_62C2CC06-98EA-4BB5-B9DB-29E60821BC72.mp3" length="146236057" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13745,7 +13736,7 @@ The Echelon Effect ― Nobility Of Loneliness<br />
 Tony Anderson ― Against the Odds<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:14</itunes:duration>
 	</item>
@@ -13756,7 +13747,7 @@ Tony Anderson ― Against the Odds<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 04 Mar 2017 18:14:56 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_7_-_Oasis_1CAC879E-F721-4D79-98FE-F11254C73C27.mp3</guid>
 					<description><![CDATA[
 
 <p>For me, the artistic journey I take in creating mixes like this is my oasis: a place of refuge from life's rumblings. What's your "oasis"?</p>
@@ -13862,7 +13853,7 @@ Riccardo Eberspacher feat. Odali ― Time</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_7_-_Oasis_1CAC879E-F721-4D79-98FE-F11254C73C27.mp3" length="149954085" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_7_-_Oasis_1CAC879E-F721-4D79-98FE-F11254C73C27.mp3" length="149954085" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -13928,7 +13919,7 @@ Velvet Dreamer ― Oasis<br />
 Riccardo Eberspacher feat. Odali ― Time<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:01:36</itunes:duration>
 	</item>
@@ -13939,7 +13930,7 @@ Riccardo Eberspacher feat. Odali ― Time<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 02 Feb 2017 17:00:14 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_6_-_Amazing_Day_91A7D138-00A9-4052-BC1E-A87A7F4B3DEA.mp3</guid>
 					<description><![CDATA[
 
 <p>Life has a beautiful, crazy design. There's beauty everywhere. There are amazing things happening everywhere if we just open our eyes to witness them.</p>
@@ -14039,7 +14030,7 @@ Elskavon ― August Evenings</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_6_-_Amazing_Day_91A7D138-00A9-4052-BC1E-A87A7F4B3DEA.mp3" length="148750535" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_6_-_Amazing_Day_91A7D138-00A9-4052-BC1E-A87A7F4B3DEA.mp3" length="148750535" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -14101,7 +14092,7 @@ Aly &amp; Fila ― Rosaires (Chill Out Mix)<br />
 Elskavon ― August Evenings<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:49</itunes:duration>
 	</item>
@@ -14112,7 +14103,7 @@ Elskavon ― August Evenings<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Sat, 31 Dec 2016 21:00:34 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_5_-_Sunny_Side_Up_1056CD9D-83CA-4B81-9FD7-F4B3B89B8E26.mp3</guid>
 					<description><![CDATA[
 
 <p>Keep your sunny side up and welcome 2017 with an optimistic soul. This mix has the contrast of sounding sunny yet warms your heart with feelings of melancholy.</p>
@@ -14258,7 +14249,7 @@ Coldplay ― See You Soon</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_5_-_Sunny_Side_Up_1056CD9D-83CA-4B81-9FD7-F4B3B89B8E26.mp3" length="143757072" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_5_-_Sunny_Side_Up_1056CD9D-83CA-4B81-9FD7-F4B3B89B8E26.mp3" length="143757072" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -14349,7 +14340,7 @@ Vangelis ― Belief<br />
 Coldplay ― See You Soon<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:07</itunes:duration>
 	</item>
@@ -14360,7 +14351,7 @@ Coldplay ― See You Soon<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Thu, 01 Dec 2016 21:00:14 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_4_-_Oblivion_9BE3BED5-58F3-4311-893C-542A483460B3.mp3</guid>
 					<description><![CDATA[
 
 <p>Oblivion is the fate of almost everything in this world. It's not something to fear, though, but to be motivated with. What masterpiece will you leave behind?</p>
@@ -14459,7 +14450,7 @@ Umber ― The Day We Left For Earth</p>
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_4_-_Oblivion_9BE3BED5-58F3-4311-893C-542A483460B3.mp3" length="145084392" type="audio/mpeg" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_4_-_Oblivion_9BE3BED5-58F3-4311-893C-542A483460B3.mp3" length="145084392" type="audio/mpeg"/>
 
 		<itunes:summary><![CDATA[
 
@@ -14521,7 +14512,7 @@ Xavier Rudd ― Home<br />
 Umber ― The Day We Left For Earth<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:58</itunes:duration>
 	</item>
@@ -14532,7 +14523,7 @@ Umber ― The Day We Left For Earth<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 14 Nov 2016 21:02:56 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_3_-_Tawny_Days_EECDF721-63C0-47AA-9ACB-F03B159D6BC1.mp3</guid>
 					<description><![CDATA[
 
 <p>It's hard to be a bright light in a dim world. Uplifting music like this mix can give you the motivation to live, learn and shine again.</p>
@@ -14632,7 +14623,7 @@ Chill De Lucia ― Without Walls (Spanish Mix)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_3_-_Tawny_Days_EECDF721-63C0-47AA-9ACB-F03B159D6BC1.mp3" length="145224508" type="audio/x-mp3" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_3_-_Tawny_Days_EECDF721-63C0-47AA-9ACB-F03B159D6BC1.mp3" length="145224508" type="audio/x-mp3"/>
 
 		<itunes:summary><![CDATA[
 
@@ -14694,7 +14685,7 @@ Mark Knopfler &amp; Evelyn Glennie ― Glory Of The Cave<br />
 Chill De Lucia ― Without Walls (Spanish Mix)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:05</itunes:duration>
 	</item>
@@ -14705,7 +14696,7 @@ Chill De Lucia ― Without Walls (Spanish Mix)<br />
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 14 Nov 2016 21:01:46 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_2_-_Somewhere_Only_We_Know.mp3</guid>
 					<description><![CDATA[
 
 <p>Do you have a favorite secluded spot where you retreat from a noisy world? This chillout mix will help give you back the positivity you need to face it back.</p>
@@ -14808,7 +14799,7 @@ Conjure One ― I Dream In Colour (Dub Chill Remix)</p></blockquote>
 					
 					
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_2_-_Somewhere_Only_We_Know.mp3" length="143086816" type="audio/mpeg" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_2_-_Somewhere_Only_We_Know.mp3" length="143086816" type="audio/mpeg"/>
 
 		<itunes:summary><![CDATA[
 
@@ -14877,7 +14868,7 @@ Escape By Night ― All My Life<br />
 53:52<br />
 Conjure One ― I Dream In Colour (Dub Chill Remix)]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:01</itunes:duration>
 	</item>
@@ -14888,7 +14879,7 @@ Conjure One ― I Dream In Colour (Dub Chill Remix)]]></itunes:summary>
 		
 		<dc:creator><![CDATA[Alaeddin]]></dc:creator>
 		<pubDate>Mon, 14 Nov 2016 21:00:08 +0000</pubDate>
-<guid isPermaLink="false">https://archive.org/details/ChillPills</guid>
+<guid isPermaLink="false">https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_1_-_I_Will_Always_Return.mp3</guid>
 					<description><![CDATA[
 
 <p><a href="http://www.djseroton.com/unwind">Unwind chillout mix series</a> started it all. Chill Pills are the evolution. The same great feel-good sounds you loved, with a greater dose of uplifting emotions.</p>
@@ -14992,7 +14983,7 @@ Nils Frahm ― Me (Bonus Track)</p>
 					
 			
 		
-		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_1_-_I_Will_Always_Return.mp3" length="144061614" type="audio/mpeg" />
+		<enclosure url="https://archive.org/download/ChillPills/Uplifting_Pills_-_Chill_Pill_1_-_I_Will_Always_Return.mp3" length="144061614" type="audio/mpeg"/>
 
 		<itunes:summary><![CDATA[
 
@@ -15058,7 +15049,7 @@ Chris Botti ― A Few More Days, A Few More Weeks<br />
 Nils Frahm ― Me (Bonus Track)<br />
 <br />]]></itunes:summary>
 		<itunes:author>Alaeddin</itunes:author>
-<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg" />		<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://ia800902.us.archive.org/16/items/ChillPills/cover.jpg"/>		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>59:44</itunes:duration>
 	</item>
